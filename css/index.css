@@ -231,3 +231,76 @@ video {
     color: #00283c;
     font-size: 18px;
 }
+
+.sectionC {
+    display: flex;
+    padding-top: 15vh;
+    justify-content: center;
+    gap: 1vw;
+}
+
+.sectionC1 {
+    width: 48%;
+    height: 95vh;
+    overflow: hidden;
+
+}
+
+.sectionC1-inner {
+    width: 100%;
+    height: 100%;
+    background-image: url(../img/mwatch.avif);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 6vw;
+    gap: 5vh;
+    transition: all 0.8s ease-in-out;
+
+}
+
+.sectionC1-inner:hover {
+    transform: scale(1.1);
+}
+
+
+.sectionC2 {
+    width: 48%;
+    height: 95vh;
+    overflow: hidden;
+}
+
+.sectionC2-inner {
+    width: 100%;
+    height: 100%;
+    background-image: url(../img/fwatch.avif);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 6vw;
+    gap: 5vh;
+    transition: all 0.8s ease-in-out;
+
+}
+
+.sectionC2-inner:hover {
+    transform: scale(1.1);
+}
+
+.men {
+    font-size: 35px;
+    color: white;
+}
+
+.shop {
+    font-size: 16px;
+    color: white;
+    font-weight: 600;
+}
+.sectionD{
+     padding-top: 15vh;
+}
