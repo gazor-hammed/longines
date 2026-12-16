@@ -301,6 +301,31 @@ video {
     color: white;
     font-weight: 600;
 }
-.sectionD{
-     padding-top: 15vh;
+
+.sectionD {
+    padding: 15vh 0;
+    margin-bottom: 15vh;
+}
+
+.sectionE {
+    height: 85vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    
+}
+
+.sectionE1 {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 15vh;
+    gap: 4vh;
+}
+.inner-E{
+    display: flex;
+    gap: 3vw;
 }
