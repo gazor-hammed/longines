@@ -329,3 +329,7 @@ video {
     display: flex;
     gap: 3vw;
 }
+.sectionF {
+    padding: 15vh 0;
+    margin-bottom: 15vh;
+}
