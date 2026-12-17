@@ -341,6 +341,7 @@ video {
     padding-top: 15vh;
     justify-content: center;
     gap: 1vw;
+    margin-bottom: 18vh;
 }
 
 .sectionG1 {
@@ -374,6 +375,7 @@ video {
     width: 48%;
     height: 95vh;
     overflow: hidden;
+
 }
 
 .sectionG2-inner {
@@ -409,3 +411,39 @@ video {
 .lon{
     color: #00283c;
 }
+.disc{
+    text-align: center;
+    font-size: 35px;
+    font-weight: 700;
+    color: black;
+
+}
+.box{
+    height: 65vh;
+    width: 25vw;
+    background-color: #666;
+}
+.H-inner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #00283c;
+    font-weight: 700;
+    gap: 4vh;
+}
+.H-inner a{
+    color: #00283c;
+}
+.sectionH-1{
+    padding-top: 10vh;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.tor{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    position: static;
+}
+
