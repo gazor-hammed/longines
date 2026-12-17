@@ -314,7 +314,7 @@ video {
     flex-direction: column;
     justify-content: flex-end;
     align-items: center;
-    
+
 }
 
 .sectionE1 {
@@ -325,11 +325,87 @@ video {
     padding-bottom: 15vh;
     gap: 4vh;
 }
-.inner-E{
+
+.inner-E {
     display: flex;
     gap: 3vw;
 }
+
 .sectionF {
     padding: 15vh 0;
     margin-bottom: 15vh;
+}
+
+.sectionG {
+    display: flex;
+    padding-top: 15vh;
+    justify-content: center;
+    gap: 1vw;
+}
+
+.sectionG1 {
+    width: 48%;
+    height: 95vh;
+    overflow: hidden;
+
+}
+
+.sectionG1-inner {
+    width: 100%;
+    height: 100%;
+    background-image: url(../img/Spirit-pilot_2col_d.avif);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding:3vw 7vw;
+    gap: 5vh;
+    transition: all 0.8s ease-in-out;
+
+}
+
+.sectionG1-inner:hover {
+    transform: scale(1.1);
+}
+
+
+.sectionG2 {
+    width: 48%;
+    height: 95vh;
+    overflow: hidden;
+}
+
+.sectionG2-inner {
+    width: 100%;
+    height: 100%;
+    background-image: url(../img/hp_monopusher_2col_d.avif);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding:3vw 7vw ;
+    gap: 5vh;
+    transition: all 0.8s ease-in-out;
+
+}
+
+.sectionG2-inner:hover {
+    transform: scale(1.1);
+}
+.menG {
+    font-size: 40px;
+    color: white;
+    text-align: center;
+}
+
+.shopG {
+    font-size: 16px;
+    color: white;
+    font-weight: 600;
+
+}
+.lon{
+    color: #00283c;
 }
